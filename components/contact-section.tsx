@@ -53,7 +53,7 @@ export function ContactSection() {
   }
 
   return (
-    <section id="contacto" className="mx-auto max-w-7xl px-4 md:px-8 py-20">
+    <section id="contacto" className="mx-auto max-w-7xl px-4 md:px-8 py-10 md:py-14">
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
           <SectionHeading kicker="Contacto" title="¿Listo para saber qué tan seguro estás realmente?" />

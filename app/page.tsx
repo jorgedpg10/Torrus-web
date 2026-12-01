@@ -56,7 +56,7 @@ export default function Home() {
       <section id="inicio" className="relative overflow-hidden">
         <div className="absolute inset-0 grid-bg opacity-40" />
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background" />
-        <div className="relative mx-auto max-w-7xl px-4 md:px-8 pt-20 pb-24 md:pt-32 md:pb-32">
+        <div className="relative mx-auto max-w-7xl px-4 md:px-8 pt-20 pb-12 md:pt-32 md:pb-16">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary mono">
               <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
@@ -85,7 +85,7 @@ export default function Home() {
       </section>
 
       {/* PROBLEMA */}
-      <section className="mx-auto max-w-5xl px-4 md:px-8 py-20">
+      <section className="mx-auto max-w-5xl px-4 md:px-8 py-10 md:py-14">
         <div className="rounded-2xl border border-border bg-card/40 p-8 md:p-12 backdrop-blur">
           <div className="flex items-start gap-4">
             <ShieldAlert className="h-8 w-8 text-primary shrink-0 mt-1" />
@@ -106,7 +106,7 @@ export default function Home() {
       </section>
 
       {/* SERVICIOS */}
-      <section id="servicios" className="mx-auto max-w-7xl px-4 md:px-8 py-20">
+      <section id="servicios" className="mx-auto max-w-7xl px-4 md:px-8 py-10 md:py-14">
         <SectionHeading kicker="Servicios" title="Cómo protegemos tu organización" />
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
@@ -122,7 +122,7 @@ export default function Home() {
       </section>
 
       {/* METODOLOGIA */}
-      <section id="metodologia" className="mx-auto max-w-7xl px-4 md:px-8 py-20">
+      <section id="metodologia" className="mx-auto max-w-7xl px-4 md:px-8 py-10 md:py-14">
         <SectionHeading kicker="Metodología" title="Un proceso probado en 5 fases" />
         <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-5">
           {method.map((m) => (
@@ -137,7 +137,7 @@ export default function Home() {
       </section>
 
       {/* WHY */}
-      <section className="mx-auto max-w-7xl px-4 md:px-8 py-20">
+      <section className="mx-auto max-w-7xl px-4 md:px-8 py-10 md:py-14">
         <SectionHeading kicker="Por qué Torrus" title="Lo que nos diferencia" />
         <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {whyUs.map((w) => (
@@ -151,7 +151,7 @@ export default function Home() {
       </section>
 
       {/* CASOS */}
-      <section id="casos" className="mx-auto max-w-7xl px-4 md:px-8 py-20">
+      <section id="casos" className="mx-auto max-w-7xl px-4 md:px-8 py-10 md:py-14">
         <SectionHeading kicker="Casos de éxito" title="Sectores en los que hemos trabajado" />
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {sectors.map((s) => (
@@ -168,7 +168,7 @@ export default function Home() {
       </section>
 
       {/* NOSOTROS */}
-      <section id="nosotros" className="mx-auto max-w-5xl px-4 md:px-8 py-20">
+      <section id="nosotros" className="mx-auto max-w-5xl px-4 md:px-8 py-10 md:py-14">
         <SectionHeading kicker="Sobre nosotros" title="Seguridad real, no cumplimiento en papel" />
         <div className="mt-8 space-y-4 text-lg text-muted-foreground">
           <p>Torrus nace de la convicción de que la seguridad real no se mide por cumplimiento, sino por <span className="text-foreground font-semibold">resistencia ante ataques reales</span>.</p>
