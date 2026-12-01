@@ -56,8 +56,8 @@ export default function Home() {
       <section id="inicio" className="relative overflow-hidden">
         <div className="absolute inset-0 grid-bg opacity-40" />
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background" />
-        <div className="relative mx-auto max-w-7xl px-4 md:px-8 pt-20 pb-12 md:pt-32 md:pb-16">
-          <div className="max-w-3xl">
+        <div className="relative mx-auto max-w-7xl px-4 md:px-8 pt-6 pb-12 md:pt-8 md:pb-16">
+          <div className="mx-auto max-w-3xl text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary mono">
               <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
               ATTACK DRIVEN SECURITY
@@ -68,11 +68,11 @@ export default function Home() {
             <p className="mt-4 text-2xl md:text-3xl font-medium text-foreground/90">
               Pensamos como atacantes<br />para que tú no tengas que sufrir como víctima.
             </p>
-            <p className="mt-6 max-w-2xl text-lg text-muted-foreground">
+            <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
               Realizamos pentesting y auditorías de seguridad ofensiva que
               exponen vulnerabilidades reales — antes de que un adversario lo haga.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
               <a href="#contacto" className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition">
                 Solicita tu Pentest <ArrowRight className="h-4 w-4" />
               </a>
