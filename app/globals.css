@@ -77,3 +77,31 @@
     linear-gradient(90deg, oklch(0.62 0.14 258 / 0.08) 1px, transparent 1px);
   background-size: 48px 48px;
 }
+
+@utility dot-bg {
+  background-image: radial-gradient(oklch(0.62 0.14 258 / 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@utility fade-radial {
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 30%, transparent 80%);
+}
+
+@utility fade-y {
+  mask-image: linear-gradient(180deg, transparent, black 15%, black 85%, transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent, black 15%, black 85%, transparent);
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -20px) scale(1.08); }
+}
+
+@utility animate-drift {
+  animation: drift 18s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-drift { animation: none; }
+}

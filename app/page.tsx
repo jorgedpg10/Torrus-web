@@ -49,13 +49,23 @@ const sectors = [
 
 export default function Home() {
   return (
-    <div className="min-h-screen">
+    <div className="relative isolate min-h-screen overflow-x-clip">
+      {/* DECORACIÓN DE FONDO */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
+        <div className="absolute inset-0 dot-bg fade-y opacity-60" />
+        <div className="absolute top-[18%] -left-40 h-[520px] w-[520px] rounded-full bg-primary/15 blur-[120px] animate-drift" />
+        <div className="absolute top-[38%] -right-40 h-[560px] w-[560px] rounded-full bg-[oklch(0.55_0.16_285/0.14)] blur-[130px] animate-drift [animation-delay:-6s]" />
+        <div className="absolute top-[62%] -left-32 h-[480px] w-[480px] rounded-full bg-primary/12 blur-[120px] animate-drift [animation-delay:-10s]" />
+        <div className="absolute top-[82%] -right-32 h-[500px] w-[500px] rounded-full bg-primary/15 blur-[120px] animate-drift [animation-delay:-3s]" />
+      </div>
+
       <SiteHeader />
 
       {/* HERO */}
       <section id="inicio" className="relative overflow-hidden">
-        <div className="absolute inset-0 grid-bg opacity-40" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background" />
+        <div aria-hidden className="absolute inset-0 grid-bg fade-radial" />
+        <div aria-hidden className="absolute left-1/2 top-0 h-[420px] w-[900px] max-w-full -translate-x-1/2 rounded-full bg-primary/20 blur-[120px]" />
+        <div aria-hidden className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
         <div className="relative mx-auto max-w-7xl px-4 md:px-8 pt-6 pb-12 md:pt-8 md:pb-16">
           <div className="mx-auto max-w-3xl text-center">
             <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-medium text-primary mono">
